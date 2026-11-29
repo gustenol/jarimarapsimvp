@@ -28,3 +28,8 @@ use the editor.
   own key and store it in Secrets.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
 <!-- LOVABLE:END -->
+
+## Application rules
+- Keep the institutional experience as one index route with section anchors because the brief explicitly requests a single scrolling page.
+- Use official asset pointers for the brand; never substitute an invented portrait for the clinician's photograph.
+- Keep contact configuration in a browser-safe module; without a verified phone number, offer email rather than constructing a fictitious WhatsApp destination.
