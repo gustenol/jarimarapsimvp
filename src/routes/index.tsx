@@ -17,7 +17,6 @@ import {
 import { ContactButton } from "@/components/site/contact-button";
 import { FinalCta } from "@/components/site/final-cta";
 import { SiteLayout } from "@/components/site/site-layout";
-import logoAsset from "@/assets/logo.asset.json";
 import symbolAsset from "@/assets/symbol.asset.json";
 import { clinic } from "@/lib/clinic";
 import { demands, questions, steps } from "@/lib/site-content";
@@ -50,17 +49,18 @@ function Index() {
       <section className="hero" aria-labelledby="hero-title">
         <div className="site-container hero-grid">
           <div className="hero-copy reveal">
+            <p className="hero-name">Jarimara Pires</p>
             <p className="eyebrow">Psicóloga clínica · Psicanálise · {clinic.registration}</p>
             <h1 id="hero-title">
               Um espaço seguro de escuta onde você <em>não precisa ser forte</em> o tempo inteiro.
             </h1>
             <p className="hero-description">
-              Atendimento psicológico online para todo o Brasil e base em Salvador (BA), com olhar
-              atento à saúde mental, à identidade e às vivências de mulheres negras.
+              Psicoterapia online para pessoas adultas, em todo o Brasil. Uma escuta atenta à saúde
+              mental, à identidade e às vivências de mulheres negras.
             </p>
             <div className="hero-actions">
               <ContactButton>
-                Agendar primeira conversa <ArrowUpRight />
+                Conversar sobre atendimento <ArrowUpRight />
               </ContactButton>
               <Button asChild variant="editorial">
                 <Link to="/sobre">
@@ -89,7 +89,6 @@ function Index() {
               Cada história é única.
               <br /> Sua escuta também.
             </p>
-            <span className="art-footer">ORIGEM · SINGULARIDADE · ACOLHIMENTO</span>
           </div>
         </div>
       </section>
@@ -106,7 +105,7 @@ function Index() {
           </div>
           <div className="trust-item">
             <LockKeyhole />
-            <span>Sigilo e Rigor Profissional (CFP)</span>
+            <span>Sigilo e responsabilidade profissional</span>
           </div>
         </div>
       </div>
@@ -192,8 +191,8 @@ function Index() {
               sem respostas prontas e sem a exigência de dar conta de tudo.
             </p>
             <blockquote>
-              “Escutar é acolher. Na análise, suas raízes e sua singularidade têm espaço para existir
-              sem julgamentos.”
+              “Escutar é acolher. Na análise, suas raízes e sua singularidade têm espaço para
+              existir sem julgamentos.”
             </blockquote>
             <Button asChild variant="editorial" className="section-button">
               <Link to="/sobre">

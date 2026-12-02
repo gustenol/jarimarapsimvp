@@ -44,7 +44,7 @@ export function SiteHeader() {
             );
           })}
           <ContactButton className="header-cta">
-            Agendar conversa <ArrowUpRight />
+            Entrar em contato <ArrowUpRight />
           </ContactButton>
         </nav>
         <Button
@@ -77,7 +77,7 @@ export function SiteHeader() {
             );
           })}
           <ContactButton>
-            Agendar conversa <ArrowUpRight />
+            Entrar em contato <ArrowUpRight />
           </ContactButton>
         </nav>
       )}

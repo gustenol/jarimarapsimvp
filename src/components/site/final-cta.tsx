@@ -13,7 +13,7 @@ export function FinalCta() {
         </div>
         <ContactButton>
           <MessageCircle />
-          {clinic.whatsappNumber ? "Conversar pelo WhatsApp" : "Agendar uma conversa"}
+          {clinic.whatsappNumber ? "Conversar pelo WhatsApp" : "Conversar sobre atendimento"}
           <ArrowUpRight />
         </ContactButton>
       </div>

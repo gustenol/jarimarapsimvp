@@ -1,6 +1,6 @@
 import { useEffect, type ReactNode } from "react";
 import { useRouterState } from "@tanstack/react-router";
-import { MessageCircle } from "lucide-react";
+import { Mail, MessageCircle } from "lucide-react";
 import { clinic } from "@/lib/clinic";
 import { ContactButton } from "./contact-button";
 import { SiteFooter } from "./site-footer";
@@ -34,7 +34,8 @@ export function SiteLayout({ children }: { children: ReactNode }) {
         variant="floating"
         label={clinic.whatsappNumber ? "Falar pelo WhatsApp" : "Entrar em contato"}
       >
-        <MessageCircle />
+        {clinic.whatsappNumber ? <MessageCircle /> : <Mail />}
+        <span>Contato</span>
       </ContactButton>
     </>
   );

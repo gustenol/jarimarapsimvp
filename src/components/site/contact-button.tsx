@@ -41,10 +41,10 @@ export function ContactButton({
       </DialogTrigger>
       <DialogContent className="contact-content">
         <p className="section-label">Contato profissional</p>
-        <DialogTitle className="contact-title">Uma conversa, no seu tempo.</DialogTitle>
+        <DialogTitle className="contact-title">Contato com Jarimara Pires</DialogTitle>
         <DialogDescription className="contact-description">
-          Entre em contato para tirar dúvidas sobre o atendimento e conhecer a disponibilidade de
-          horários.
+          Podemos conversar por e-mail sobre o atendimento, os horários disponíveis e os honorários,
+          no seu tempo.
         </DialogDescription>
         <a className="contact-email" href={`mailto:${clinic.email}`}>
           {clinic.email}
