@@ -17,6 +17,7 @@ import {
 import { ContactButton } from "@/components/site/contact-button";
 import { FinalCta } from "@/components/site/final-cta";
 import { SiteLayout } from "@/components/site/site-layout";
+import retratoAsset from "@/assets/retrato.jpg.asset.json";
 import symbolAsset from "@/assets/symbol.asset.json";
 import { clinic } from "@/lib/clinic";
 import { demands, questions, steps } from "@/lib/site-content";
@@ -72,23 +73,19 @@ function Index() {
               <MapPin /> Salvador, Bahia · Online para todo o Brasil
             </p>
           </div>
-          <div
-            className="brand-art reveal"
-            aria-label="Entre raízes e identidade — símbolo oficial de Jarimara Pires"
-          >
-            <p className="art-eyebrow">Entre raízes e identidade</p>
-            <img
-              className="hero-symbol"
-              src={symbolAsset.url}
-              alt="Símbolo que une raízes de árvore e linhas de impressão digital"
-              width="222"
-              height="216"
-            />
-            <span className="art-rule" />
-            <p className="art-caption">
-              Cada história é única.
-              <br /> Sua escuta também.
-            </p>
+          <div className="brand-art reveal">
+            <div className="portrait-frame">
+              <img
+                className="hero-portrait"
+                src={retratoAsset.url}
+                alt="Jarimara Pires, psicóloga clínica, sentada e sorrindo em seu consultório, diante de uma estante de livros"
+                width="420"
+                height="460"
+              />
+            </div>
+            <span className="brand-badge" aria-hidden="true">
+              <img src={symbolAsset.url} alt="" width="46" height="45" />
+            </span>
           </div>
         </div>
       </section>

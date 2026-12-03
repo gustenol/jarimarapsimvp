@@ -7,5 +7,5 @@
 - [x] Verificar a nova navegação e os estados interativos no navegador.
 - [x] Refinar hierarquia visual, leitura e clareza dos contatos sem alterar a identidade.
 - [x] Conferir o refinamento e os contatos no computador e celular.
-- [ ] Inserir fotografia profissional — aguardando envio.
+- [x] Inserir fotografia profissional de Jarimara no destaque inicial.
 - [ ] Ativar links de WhatsApp — aguardando número com DDD.
